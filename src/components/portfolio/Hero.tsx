@@ -3,7 +3,7 @@ import { useReducedMotion } from 'framer-motion'
 import Avatar from './Avatar'
 
 const resumeUrl = import.meta.env.VITE_RESUME_URL || '#resume_url';
-const topics = ['Spring Boot APIs', 'Digital Banking', 'CI/CD Pipelines']
+const topics = ['Frontend', 'Backend API', 'Digital Banking', 'CI/CD Pipelines']
 
 function Typewriter() {
   const reducedMotion = useReducedMotion()
