@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useReducedMotion } from 'framer-motion'
 import Avatar from './Avatar'
 
-const resumeUrl = 'https://drive.google.com/file/d/1fuwJbAfvxPEyWl93a8lrNIVRewqM24Cq/view?usp=sharing'
+const resumeUrl = import.meta.env.VITE_RESUME_URL || '#resume_url';
 const topics = ['Spring Boot APIs', 'Digital Banking', 'CI/CD Pipelines']
 
 function Typewriter() {
