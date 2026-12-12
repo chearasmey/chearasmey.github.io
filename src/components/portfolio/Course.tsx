@@ -4,10 +4,12 @@ export default function Course() {
             <h2 id="courses-title" className="portfolio-section-title">Short Courses</h2>
             <div className="workeduc-box mx-3 md:mx-3">
                 <div className="workeduc-content">
-                    <span className="year"><i className="bx bxs-calendar"></i> November 2026</span>
+                    <span className="year"><i className="bx bxs-calendar"></i> December 2026</span>
                     <h3 className='font-bold'>KodeKloud</h3>
                     <p>
-                        DevOps Mastery Specialization
+                        <a href="https://coursera.org/verify/specialization/1BIHPWED72KJ" target="_blank" title="Proof of completion">
+                            DevOps Mastery Specialization
+                        </a>
                     </p>
                 </div>
                 <div className="workeduc-content">
